@@ -1,7 +1,7 @@
 {
   description = "GitHub Simple Startpage Generator";
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs";
+    nixpkgs.url = "nixpkgs"; # registry -> nixos-hive's locked rev
     flake-utils.url = "github:numtide/flake-utils";
   };
   outputs = inputs@{ self, ... }:

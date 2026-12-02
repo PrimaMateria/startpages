@@ -695,10 +695,6 @@
               lbl: Grafana
               url: https://grafana.itops.finapi.net
             - !Link
-              ico: <i class="fa-solid fa-archive"></i>
-              lbl: Artifactory
-              url: https://repo.finapi.io/ui/repos/tree/General/webform-releases
-            - !Link
               ico: <i class="fa-brands fa-jenkins"></i>
               lbl: Deploy job
               url: https://jenkins.itops.finapi.net/job/deploy_staging/build?delay=0sec
@@ -708,7 +704,7 @@
               url: https://di-iammiddleware-ui.finapi-general-staging.finapi.net/
             - !Link
               ico: <i class="fa-solid fa-fish"></i>
-              lbl: Test Mandator Createor
+              lbl: Test Mandator Creator
               url: https://dev-test-mandator-creator.pages.finapi.ghe.com/
 - name: Projects
   columns:
@@ -830,6 +826,20 @@
               ico: <i class="fa-solid fa-rocket"></i>
               lbl: FDS | Release Staging
               url: https://design-system-finapi-general-release-staging.finapi.io/
+        - name: FUI
+          rows:
+            - !Link
+              ico: <i class="fa-brands fa-bitbucket"></i>
+              lbl: FUI | Bitbucket
+              url: https://bitbucket.org/teaminvest/web-form-design-system/pull-requests/
+            - !Link
+              ico: <i class="fa-brands fa-jenkins"></i>
+              lbl: FUI | Jenkins
+              url: https://jenkins.dev.finapi.net/job/webform-design-system
+            - !Link
+              ico: <i class="fa-solid fa-rocket"></i>
+              lbl: FUI | Storybook
+              url: webform-design-system-finapi-general-release-staging.finapi.io/?path=/docs/introduction--docs
         - name: FWL
           rows:
             - !Link
