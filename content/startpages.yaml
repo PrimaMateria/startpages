@@ -839,7 +839,7 @@
             - !Link
               ico: <i class="fa-solid fa-rocket"></i>
               lbl: FUI | Storybook
-              url: webform-design-system-finapi-general-release-staging.finapi.io/?path=/docs/introduction--docs
+              url: https://webform-design-system-finapi-general-release-staging.finapi.io
         - name: FWL
           rows:
             - !Link
