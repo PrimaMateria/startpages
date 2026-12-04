@@ -837,6 +837,10 @@
               lbl: FUI | Jenkins
               url: https://jenkins.dev.finapi.net/job/webform-design-system
             - !Link
+              ico: <i class="fa-brands fa-jenkins"></i>
+              lbl: FUI | Jenkins Screenshots
+              url: https://jenkins.dev.finapi.net/job/webform-design-system-screenshots/
+            - !Link
               ico: <i class="fa-solid fa-rocket"></i>
               lbl: FUI | Storybook
               url: https://webform-design-system-finapi-general-release-staging.finapi.io
@@ -850,6 +854,10 @@
               ico: <i class="fa-brands fa-jenkins"></i>
               lbl: FWL | Jenkins
               url: https://jenkins.dev.finapi.net/job/finapi-widget-library/
+            - !Link
+              ico: <i class="fa-brands fa-jenkins"></i>
+              lbl: FWL | Jenkins Screenshots
+              url: https://jenkins.dev.finapi.net/job/finapi-widget-library-screenshots/
             - !Link
               ico: <i class="fa-solid fa-plane"></i>
               lbl: FWL | Staging
