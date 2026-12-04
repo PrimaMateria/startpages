@@ -831,7 +831,7 @@
             - !Link
               ico: <i class="fa-brands fa-bitbucket"></i>
               lbl: FUI | Bitbucket
-              url: https://bitbucket.org/teaminvest/web-form-design-system/pull-requests/
+              url: https://bitbucket.org/teaminvest/finapi-ui/pull-requests/
             - !Link
               ico: <i class="fa-brands fa-jenkins"></i>
               lbl: FUI | Jenkins
