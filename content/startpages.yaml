@@ -683,6 +683,14 @@
               lbl: OneLogin
               url: https://finapi.onelogin.com/portal/
             - !Link
+              ico: <i class="fa-solid fa-dice-three"></i>
+              lbl: Opendesk
+              url: https://portal.opendesk.finapi.cloud
+            - !Link
+              ico: <i class="fa-solid fa-vault"></i>
+              lbl: Vault
+              url: https://vault.finapi.cloud
+            - !Link
               ico: <i class="fa-solid fa-broadcast-tower"></i>
               lbl: Sonar
               url: https://sonarcloud.io/organizations/finapi/projects
